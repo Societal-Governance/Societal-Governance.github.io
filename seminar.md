@@ -403,14 +403,14 @@ In 2026, we launched a monthly online seminar series on societal governance to s
 
 
 <div class="seminar-card">
-  <details id="seminar-7">
+  <details id="seminar-9">
   <summary class="seminar-summary">
     <span class="seminar-left">
-      <span class="seminar-series">Seminar Series #7</span>
+      <span class="seminar-series">Seminar Series #9</span>
       <span class="seminar-title">Robust Governance and Strategy Management-at-Scale</span>
     </span>
     <span class="seminar-right">
-      <span class="seminar-meta">John Bryson, Dec. 4th 2026</span>
+      <span class="seminar-meta">John Bryson, Feb. 5th 2027</span>
       <span class="arrow">▶</span>
     </span>
   </summary>
@@ -420,9 +420,9 @@ In 2026, we launched a monthly online seminar series on societal governance to s
           <p><strong>Speaker:</strong> <a href="https://www.hhh.umn.edu/directory/john-bryson" target="_blank" rel="noopener noreferrer">John Bryson</a></p>
           <p><strong>Affiliation:</strong> University of Minnesota</p>
           <p><strong>Date &amp; Time:</strong><br>
-            December 4th, 2026, 8:00am-9:00am, ET<br>
-            December 4th, 2026, 1:00pm-2:00pm, UK<br>
-            December 4th, 2026, 9:00pm-10:00pm, China
+            February 5th, 2027, 8:00am-9:00am, ET<br>
+            February 5th, 2027, 1:00pm-2:00pm, UK<br>
+            February 5th, 2027, 9:00pm-10:00pm, China
           </p>
         </div>
         <div class="seminar-photo"></div>
