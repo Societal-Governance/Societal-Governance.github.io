@@ -486,7 +486,9 @@ In 2026, we launched a monthly online seminar series on societal governance to s
             January 8th, 2027, 9:00pm-10:00pm, China
           </p>
         </div>
-        <div class="seminar-photo"></div>
+        <div class="seminar-photo">
+          <img src="assets/images/Dan-Guttman.jpg" alt="Dan Guttman">
+        </div>
       </div>
     </div>
   </details>
@@ -516,7 +518,9 @@ In 2026, we launched a monthly online seminar series on societal governance to s
             February 5th, 2027, 9:00pm-10:00pm, China
           </p>
         </div>
-        <div class="seminar-photo"></div>
+        <div class="seminar-photo">
+          <img src="assets/images/John-Bryson.jpg" alt="John Bryson">
+        </div>
       </div>
       <hr class="seminar-divider">
     </div>
@@ -547,7 +551,9 @@ In 2026, we launched a monthly online seminar series on societal governance to s
             March 5th, 2027, 9:00pm-10:00pm, China
           </p>
         </div>
-        <div class="seminar-photo"></div>
+        <div class="seminar-photo">
+          <img src="assets/images/Aseem-Prakash.jpg" alt="Aseem Prakash">
+        </div>
       </div>
     </div>
   </details>
@@ -577,7 +583,9 @@ In 2026, we launched a monthly online seminar series on societal governance to s
             April 2nd, 2027, 8:00pm-9:00pm, China
           </p>
         </div>
-        <div class="seminar-photo"></div>
+        <div class="seminar-photo">
+          <img src="assets/images/Mauro-Guillen.jpg" alt="Mauro Guillén">
+        </div>
       </div>
     </div>
   </details>
@@ -607,7 +615,9 @@ In 2026, we launched a monthly online seminar series on societal governance to s
             May 7th, 2027, 8:00pm-9:00pm, China
           </p>
         </div>
-        <div class="seminar-photo"></div>
+        <div class="seminar-photo">
+          <img src="assets/images/Yuen-Yuen-Ang.png" alt="Yuen Yuen Ang">
+        </div>
       </div>
       <hr class="seminar-divider">
       <div class="seminar-abstract">
@@ -652,7 +662,9 @@ In 2026, we launched a monthly online seminar series on societal governance to s
             June 4th, 2027, 8:00pm-9:00pm, China
           </p>
         </div>
-        <div class="seminar-photo"></div>
+        <div class="seminar-photo">
+          <img src="assets/images/Jamie-Peck.jpg" alt="Jamie Peck">
+        </div>
       </div>
     </div>
   </details>
@@ -682,7 +694,9 @@ In 2026, we launched a monthly online seminar series on societal governance to s
             July 2nd, 2027, 8:00pm-9:00pm, China
           </p>
         </div>
-        <div class="seminar-photo"></div>
+        <div class="seminar-photo">
+          <img src="assets/images/Branko-Milanovic.jpg" alt="Branko Milanović">
+        </div>
       </div>
     </div>
   </details>
@@ -711,7 +725,9 @@ In 2026, we launched a monthly online seminar series on societal governance to s
             September 3rd, 2027, 8:00pm-9:00pm, China
           </p>
         </div>
-        <div class="seminar-photo"></div>
+        <div class="seminar-photo">
+          <img src="assets/images/Bob-Jessop.jpg" alt="Bob Jessop">
+        </div>
       </div>
       <hr class="seminar-divider">
       <div class="seminar-abstract">
