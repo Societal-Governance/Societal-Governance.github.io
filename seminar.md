@@ -616,7 +616,7 @@ In 2026, we launched a monthly online seminar series on societal governance to s
           </p>
         </div>
         <div class="seminar-photo">
-          <img src="assets/images/Yuen-Yuen-Ang.png" alt="Yuen Yuen Ang">
+          <img src="assets/images/Yuen-Yuen-Ang.png" alt="Yuen Yuen Ang" style="object-position: right center;">
         </div>
       </div>
       <hr class="seminar-divider">
