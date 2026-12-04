@@ -464,6 +464,36 @@ In 2026, we launched a monthly online seminar series on societal governance to s
 
 
 <div class="seminar-card">
+  <details id="seminar-8">
+  <summary class="seminar-summary">
+    <span class="seminar-left">
+      <span class="seminar-series">Seminar Series #8</span>
+      <span class="seminar-title">21st Century Comparative Governance Learning: Building Blocks for Translating Among Systems</span>
+    </span>
+    <span class="seminar-right">
+      <span class="seminar-meta">Dan Guttman, Jan. 8th 2027</span>
+      <span class="arrow">▶</span>
+    </span>
+  </summary>
+    <div class="seminar-content">
+      <div class="seminar-top">
+        <div class="seminar-text">
+          <p><strong>Speaker:</strong> <a href="https://fddi.fudan.edu.cn/fddien/16/16/c41489a661014/page.htm" target="_blank" rel="noopener noreferrer">Dan Guttman</a></p>
+          <p><strong>Affiliations:</strong> New York University; Fudan University</p>
+          <p><strong>Date &amp; Time:</strong><br>
+            January 8th, 2027, 8:00am-9:00am, ET<br>
+            January 8th, 2027, 1:00pm-2:00pm, UK<br>
+            January 8th, 2027, 9:00pm-10:00pm, China
+          </p>
+        </div>
+        <div class="seminar-photo"></div>
+      </div>
+    </div>
+  </details>
+</div>
+
+
+<div class="seminar-card">
   <details id="seminar-9">
   <summary class="seminar-summary">
     <span class="seminar-left">
@@ -489,10 +519,6 @@ In 2026, we launched a monthly online seminar series on societal governance to s
         <div class="seminar-photo"></div>
       </div>
       <hr class="seminar-divider">
-      <div class="seminar-abstract">
-        <h3>Abstract</h3>
-        <p></p>
-      </div>
     </div>
   </details>
 </div>
@@ -526,6 +552,37 @@ In 2026, we launched a monthly online seminar series on societal governance to s
     </div>
   </details>
 </div>
+
+
+<div class="seminar-card">
+  <details id="seminar-11">
+  <summary class="seminar-summary">
+    <span class="seminar-left">
+      <span class="seminar-series">Seminar Series #11</span>
+      <span class="seminar-title">U.S.-China Hegemonic Rivalry: A Simulation of Future Scenarios</span>
+    </span>
+    <span class="seminar-right">
+      <span class="seminar-meta">Mauro Guillén, Apr. 2nd 2027</span>
+      <span class="arrow">▶</span>
+    </span>
+  </summary>
+    <div class="seminar-content">
+      <div class="seminar-top">
+        <div class="seminar-text">
+          <p><strong>Speaker:</strong> <a href="https://mgmt.wharton.upenn.edu/profile/guillen/" target="_blank" rel="noopener noreferrer">Mauro Guillén</a></p>
+          <p><strong>Affiliation:</strong> Wharton School, University of Pennsylvania</p>
+          <p><strong>Date &amp; Time:</strong><br>
+            April 2nd, 2027, 8:00am-9:00am, ET<br>
+            April 2nd, 2027, 1:00pm-2:00pm, UK<br>
+            April 2nd, 2027, 8:00pm-9:00pm, China
+          </p>
+        </div>
+        <div class="seminar-photo"></div>
+      </div>
+    </div>
+  </details>
+</div>
+
 
 <div class="seminar-card">
   <details id="seminar-12">
@@ -571,12 +628,43 @@ In 2026, we launched a monthly online seminar series on societal governance to s
   </details>
 </div>
 
+
+<div class="seminar-card">
+  <details id="seminar-13">
+  <summary class="seminar-summary">
+    <span class="seminar-left">
+      <span class="seminar-series">Seminar Series #13</span>
+      <span class="seminar-title">Polycrisis, Transformative Restructuring, and Conjunctural Analysis: Cases, Contexts, and Comparisons</span>
+    </span>
+    <span class="seminar-right">
+      <span class="seminar-meta">Jamie Peck, June 4th 2027</span>
+      <span class="arrow">▶</span>
+    </span>
+  </summary>
+    <div class="seminar-content">
+      <div class="seminar-top">
+        <div class="seminar-text">
+          <p><strong>Speaker:</strong> <a href="https://geog.ubc.ca/profile/jamie-peck/" target="_blank" rel="noopener noreferrer">Jamie Peck</a></p>
+          <p><strong>Affiliation:</strong> University of British Columbia</p>
+          <p><strong>Date &amp; Time:</strong><br>
+            June 4th, 2027, 8:00am-9:00am, ET<br>
+            June 4th, 2027, 1:00pm-2:00pm, UK<br>
+            June 4th, 2027, 8:00pm-9:00pm, China
+          </p>
+        </div>
+        <div class="seminar-photo"></div>
+      </div>
+    </div>
+  </details>
+</div>
+
+
 <div class="seminar-card">
   <details id="seminar-14">
   <summary class="seminar-summary">
     <span class="seminar-left">
       <span class="seminar-series">Seminar Series #14</span>
-      <span class="seminar-title"></span>
+      <span class="seminar-title">The Elites of New Capitalism: The US and China</span>
     </span>
     <span class="seminar-right">
       <span class="seminar-meta">Branko Milanović, July 2nd 2027</span>
