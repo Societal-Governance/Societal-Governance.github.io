@@ -9,13 +9,16 @@ description: "Societal Governance in the Face of Polycrisis: Exploring Alternati
 </p>
 
 <h1 align="center">
-  <a class="egos-title-link" href="https://docs.google.com/document/d/1WQZ7XeYFqUV-gZOkrWGiuBFox7Xe4lCa/edit?usp=drive_link&amp;ouid=104277887743127924941&amp;rtpof=true&amp;sd=true">Call for Papers</a>
+  <a class="egos-title-link" href="https://www.egos.org/jart/prj3/egos/main.jart?rel=de&amp;reserve-mode=active&amp;content-id=1787718887446&amp;subtheme_id=1763845305257" target="_blank" rel="noopener noreferrer">Call for Papers</a>
 </h1>
 <h2 align="center">
-  <a class="egos-title-link" href="https://docs.google.com/document/d/1WQZ7XeYFqUV-gZOkrWGiuBFox7Xe4lCa/edit?usp=drive_link&amp;ouid=104277887743127924941&amp;rtpof=true&amp;sd=true">Societal Governance in the Face of Grand Challenges: Perspectives from the Global North and South, East and West</a>
+  <a class="egos-title-link" href="https://www.egos.org/jart/prj3/egos/main.jart?rel=de&amp;reserve-mode=active&amp;content-id=1787718887446&amp;subtheme_id=1763845305257" target="_blank" rel="noopener noreferrer">Societal Governance in the Face of Grand Challenges: Perspectives from the Global North and South, East and West</a>
 </h2>
 
-<p class="egos-submission-note"><strong>Note:</strong> The conference submission timeline will be announced by the organizers at a later date. Please stay tuned for updates.</p>
+<p class="egos-submission-note">
+  <strong>Submission deadline:</strong> January 15, 2027, at 12:00 CET.
+  <a href="https://www.egos.org/2027_Liverpool/CALL_for_short_papers" target="_blank" rel="noopener noreferrer">Official submission information</a>
+</p>
 
 <style>
 .egos-event-link {
@@ -86,7 +89,7 @@ Research on societal governance is challenging because societal governance syste
 
 This pronounced heterogeneity stands in stark contrast to the extent to which our governance frameworks have been shaped by research in the U.S. and Europe (Aguilera & Jackson, 2010), with the tacit assumption that technological, organizational, and public policy innovations emerge in “developed” Western countries and become models for developing countries (see Banerjee, 2022). This tacit assumption is increasingly untenable in a rapidly changing world where major innovations also emerge in countries such as China, India, or Brazil.
 
-The goal of our sub-theme is to inspire research on societal governance from an international and comparative perspective. Achieving this will require broadening our intellectual resources. Several theoretical perspectives can inform this endeavor, including institutional theory (e.g., Delmestri & Schüßler, 2025; Jepperson & Meyer, 2021), stakeholder theory (Amis et al., 2020), Marxism (e.g., Adler, 2015), neo-Schumpeterian theory (Bodrožić & Adler, 2025; Bodrožić et al., 2025), cultural political economy (Jessop, 2022), and neo-Gramscian theory (e.g., Wright & Nyberg, 2017). Adjacent disciplines such as public management, public policy, political science, and comparative social sciences could further enrich our dialogue.
+The goal of our sub-theme is to inspire research on societal governance from an international and comparative perspective. Achieving this will require broadening our intellectual resources. Several theoretical perspectives can inform this endeavor, including institutional theory (e.g., Delmestri & Schüßler, 2025; Jepperson & Meyer, 2021), stakeholder theory (Amis et al., 2020), Marxism (e.g., Adler, 2015), neo-Schumpeterian theory (Bodrožić & Adler, 2025; Bodrožić et al., 2025), cultural political economy (Jessop, 2010), and neo-Gramscian theory (e.g., Wright & Nyberg, 2017). Adjacent disciplines such as public management, public policy, political science, and comparative social sciences could further enrich our dialogue.
 
 Perhaps most importantly, we need to involve perspectives not only from the Global North and West, but also from the Global South and East, including Asia, Africa, and Latin America. We therefore invite papers from a wide variety of theoretical and disciplinary lenses and, in particular, papers with international and comparative perspectives. We welcome both original empirical studies and conceptual contributions.
 
@@ -110,11 +113,11 @@ Amis, J., Barney, J., Mahoney, J. T., & Wang, H. (2020). From the editors – Wh
 
 Banerjee, S. B. (2022). Decolonizing management theory: A critical perspective. *Journal of Management Studies, 59*(4), 1074–1087. [https://doi.org/10.1111/joms.12756](https://doi.org/10.1111/joms.12756)
 
-Bodrožić, Z., & Adler, P. S. (2025). System change, not climate change: Charting alternative responses to the climate crisis through international comparative research. *Journal of Management Studies, 62*(1). [https://doi.org/10.1111/joms.13192](https://doi.org/10.1111/joms.13192)
+Bodrožić, Z., & Adler, P. S. (2025). System change, not climate change: Charting alternative responses to the climate crisis through international comparative research. *Journal of Management Studies, 62*(1), 3608–3637. [https://doi.org/10.1111/joms.13192](https://doi.org/10.1111/joms.13192)
 
 Bodrožić, Z., Hartmann, R. K., & Krabbe, A. D. (2025). The ascendance and decline of entrepreneurialism: A neo-Schumpeterian perspective. *Academy of Management Perspectives*. Advance online publication. [https://doi.org/10.5465/amp.2023.0378](https://doi.org/10.5465/amp.2023.0378)
 
-Delmestri, G., & Schüßler, E. (2025). The Mission (Im)possible of climate action through quixotic institutional work. *Journal of Management Studies, 62*(2). [https://doi.org/10.1111/joms.13209](https://doi.org/10.1111/joms.13209)
+Delmestri, G., & Schüßler, E. (2025). The mission (im)possible of climate action through quixotic institutional work. *Journal of Management Studies, 62*(2), 3638–3658. [https://doi.org/10.1111/joms.13209](https://doi.org/10.1111/joms.13209)
 
 Dhanaraj, C., & Parkhe, A. (2006). Orchestrating innovation networks. *Academy of Management Review, 31*(3), 659–669. [https://doi.org/10.5465/amr.2006.21318923](https://doi.org/10.5465/amr.2006.21318923)
 
@@ -122,9 +125,7 @@ George, G., Howard-Grenville, J., Joshi, A., & Tihanyi, L. (2016). Understanding
 
 Jepperson, R. L., & Meyer, J. W. (2021). *Institutional theory: The cultural construction of organizations, states, and identities*. Cambridge University Press.
 
-Jessop, Bob. 2010 Cultural political economy and critical policy studies. *Critical policy studies*, 3 (3-4): 336-356.
-
-<!--Jessop, B. (2022). Cultural political economy and governance in a world of polycrisis. *Critical Sociology, 48*(4–5), 645–655. -->
+Jessop, B. (2010). Cultural political economy and critical policy studies. *Critical Policy Studies, 3*(3–4), 336–356. [https://doi.org/10.1080/19460171003619741](https://doi.org/10.1080/19460171003619741)
 
 Klein, P. G., Mahoney, J. T., McGahan, A. M., & Pitelis, C. N. (2019). Organizational governance adaptation: Who is in, who is out, and who gets what. *Academy of Management Review, 44*(1), 6–27. [https://doi.org/10.5465/amr.2014.0459](https://doi.org/10.5465/amr.2014.0459)
 
