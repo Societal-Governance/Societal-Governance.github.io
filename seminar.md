@@ -130,6 +130,7 @@ In 2026, we launched a monthly online seminar series on societal governance to s
           <p><strong>Speaker:</strong> 
             <a href="https://www.lse.ac.uk/people/david-soskice" target="_blank" rel="noopener noreferrer">David Soskice</a>
           </p>
+          <p><strong>Affiliation:</strong> London School of Economics</p>
           <p><strong>Date & Time:</strong><br>
             June 5th, 2026, 8:00am-9:00am, ET<br>
             June 5th, 2026, 1:00pm-2:00pm, UK<br>
@@ -607,19 +608,15 @@ In 2026, we launched a monthly online seminar series on societal governance to s
       <span class="seminar-title"></span>
     </span>
     <span class="seminar-right">
-      <span class="seminar-meta">TBC</span>
+      <span class="seminar-meta">Bob Jessop, Sept. 3rd 2027</span>
       <span class="arrow">▶</span>
     </span>
   </summary>
     <div class="seminar-content">
       <div class="seminar-top">
         <div class="seminar-text">
-          <p><strong>Speaker:</strong>
-            <!--
-            <a href="https://www.lancaster.ac.uk/humanities-arts-and-social-sciences/people/bob-jessop" target="_blank" rel="noopener noreferrer">Bob Jessop</a>
-            -->
-          </p>
-          <p><strong>Affiliation:</strong> </p>
+          <p><strong>Speaker:</strong> <a href="https://www.lancaster.ac.uk/humanities-arts-and-social-sciences/people/bob-jessop" target="_blank" rel="noopener noreferrer">Bob Jessop</a></p>
+          <p><strong>Affiliation:</strong> Lancaster University</p>
           <p><strong>Date &amp; Time:</strong><br>
             September 3rd, 2027, 8:00am-9:00am, ET<br>
             September 3rd, 2027, 1:00pm-2:00pm, UK<br>
